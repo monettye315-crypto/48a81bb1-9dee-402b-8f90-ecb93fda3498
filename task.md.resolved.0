@@ -1,0 +1,33 @@
+# antigraviDy Build — Task Tracker
+
+## Phase 1: Strip & Rebrand
+- [/] Create working fork from Dyad source
+- [ ] Remove `src/pro/` directory (FSL-licensed)
+- [ ] Remove PostHog telemetry from renderer
+- [ ] Remove Dyad Pro references (API keys, trial, budget)
+- [ ] Rename package to antigraviDy
+- [ ] Update forge.config.ts (protocol, icons, publishers)
+- [ ] Update main.ts (protocol handler, window title)
+- [ ] Update renderer.tsx (strip telemetry)
+- [ ] Fix all broken imports from pro/ removal
+- [ ] Verify app launches with `npm run dev`
+
+## Phase 2: OpenCode Integration
+- [ ] Add OpenCode provider (spawn `opencode serve`)
+- [ ] Route AI requests through OpenCode API
+- [ ] Add free model list to model picker
+- [ ] Fallback to direct Vercel AI SDK when needed
+
+## Phase 3: Enhanced Agent System
+- [ ] Reimplement agent tool system (no FSL code)
+- [ ] Terminal tool via node-pty
+- [ ] Web search tool
+- [ ] Enhanced file tools
+- [ ] MCP bridge improvements
+
+## Phase 4: UI & Polish
+- [ ] Custom branding & icons
+- [ ] Terminal panel component
+- [ ] Agent activity visualization
+- [ ] Updated default AI_RULES (upgraded stack)
+- [ ] Settings page updates

@@ -1,0 +1,6 @@
+{
+  "artifactType":  "ARTIFACT_TYPE_WALKTHROUGH",
+  "summary":  "Complete architectural reverse-engineering of the Dyad open-source AI app builder (v0.43.0). Covers the full tech stack, Electron main/renderer/preload architecture, IPC contract system, database schema (SQLite + Drizzle ORM), AI integration via Vercel AI SDK with multi-provider support, system prompts and chat modes, component inventory, routing, state management (Jotai + TanStack Query), pro/free tier separation, and key customization points for rebuilding a customized version.",
+  "updatedAt":  "2026-04-20T03:59:50.925196414Z",
+  "requestFeedback":  true
+}
